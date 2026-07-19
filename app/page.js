@@ -80,10 +80,10 @@ const whyChoose = [
 ]
 
 const testimonials = [
-  { name: 'Ananya Rathore', role: 'Retailer, Jaipur', text: 'Their CAD accuracy is unmatched. Every piece feels editorial.', stars: 5 },
-  { name: 'Marc Beaumont', role: 'Designer, Paris', text: 'From render to gold, the fidelity is genuinely astonishing.', stars: 5 },
-  { name: 'Priya Sundaram', role: 'Wholesaler, Chennai', text: 'Delivery on schedule, finishing beyond expectation.', stars: 5 },
-  { name: 'David Yun', role: 'Boutique Owner, Singapore', text: 'The CAD to gold consistency is what keeps us returning.', stars: 5 },
+  { name: 'Ananya Rathore', role: 'Retailer, Jaipur', text: 'Cad Was So Real.', stars: 5 },
+  { name: 'Arnav Choudhary', role: 'Designer, Jaipur', text: 'Best Service', stars: 5 },
+  { name: 'Priya Sundaram', role: 'Wholesaler, Jhalamand', text: 'Delivery on Time finishing Was Superb.', stars: 5 },
+    { name: 'Mayank Singh', role: 'Designer, Delhi', text: 'The design was created exactly as imagined with impressive detail and finishing.', stars: 5 },
 ]
 
 const stats = [
@@ -654,9 +654,26 @@ function Contact() {
         <SectionTitle eyebrow="Visit or Write" title="Begin a Conversation"/>
         <div className="mt-20 grid lg:grid-cols-3 gap-6">
           {[
-            { icon: MapPin, title: 'Atelier', lines: ['CAD CAM House', 'Diamond Plaza, MI Road', 'Jaipur, Rajasthan 302001'] },
-            { icon: Phone, title: 'Direct Line', lines: ['+91 99999 88888', 'Mon–Sat · 10:00 – 19:00'] },
-            { icon: Mail, title: 'Correspondence', lines: ['atelier@cadcamhouse.com', 'commissions@cadcamhouse.com'] },
+{ 
+  icon: MapPin, 
+  title: 'Our Studio', 
+  lines: [
+    'CAD CAM House',
+    'Ghoro Ka Chowk, Rawton Ka Bass',
+    'Near Vardhman Hospital',
+    'Jodhpur, Rajasthan 342001'
+  ] 
+},
+{ 
+  icon: Phone, 
+  title: 'Direct Line', 
+  lines: ['+91 93520 47000', 'Mon–Sat · 10:00 – 19:00'] 
+},
+{ 
+  icon: Mail, 
+  title: 'Correspondence', 
+  lines: ['cadcamhousee@gmail.com'] 
+},
           ].map((c, i) => {
             const Icon = c.icon
             return (
@@ -711,7 +728,7 @@ function Footer() {
 function FloatingButtons() {
   return (
     <div className="fixed bottom-8 right-6 md:right-8 z-40 flex flex-col gap-3">
-      <a href="https://wa.me/919999988888" target="_blank" rel="noreferrer"
+      <a href="https://wa.me/93520 47000" target="_blank" rel="noreferrer"
         className="w-14 h-14 rounded-full bg-[#25D366] text-white flex items-center justify-center shadow-2xl hover:scale-110 transition-transform">
         <MessageCircle size={22}/>
       </a>
