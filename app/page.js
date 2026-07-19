@@ -20,13 +20,13 @@ import {
 const IMG = {
   hero: 'https://images.unsplash.com/photo-1573408301185-9146fe634ad0',
 
-  rings: '/images/Rings.jpg',
-  earrings: '/images/Earrings.jpg',
-  pendants: '/images/Pendants.jpg',
-  necklaces: '/images/Necklaces.jpg',
-  bangles: '/images/Bangles.jpg',
-  bracelets: '/images/Bracelets.jpg',
-  mens: "/images/Men's.jpg",
+  rings: '/images/rings.jpg',
+  earrings: '/images/earrings.jpg',
+  pendants: '/images/pendants.jpg',
+  necklaces: '/images/necklaces.jpg',
+  bangles: '/images/bangles.jpg',
+  bracelets: '/images/bracelets.jpg',
+  mens: '/images/mens.jpg',
 
   p1: 'https://images.unsplash.com/photo-1538358485551-54c9925eb500',
   p2: 'https://images.unsplash.com/photo-1652434329242-645c771240ae',
