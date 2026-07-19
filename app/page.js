@@ -19,13 +19,15 @@ import {
 
 const IMG = {
   hero: 'https://images.unsplash.com/photo-1573408301185-9146fe634ad0',
-  rings: 'https://images.unsplash.com/photo-1604327538336-03d8a52d76bb',
-  earrings: 'https://images.unsplash.com/photo-1638854254875-a2416fe0fec2',
-  pendants: 'https://images.unsplash.com/photo-1601121141412-75c39efebac9',
-  necklaces: 'https://images.unsplash.com/photo-1569397288884-4d43d6738fbd',
-  bangles: 'https://images.unsplash.com/photo-1601121141461-9d6647bca1ed',
-  bracelets: 'https://images.unsplash.com/photo-1651160670627-2896ddf7822f',
-  mens: 'https://images.unsplash.com/photo-1716511956048-e0532bd9746e',
+
+  rings: '/images/Rings.jpg',
+  earrings: '/images/Earrings.jpg',
+  pendants: '/images/Pendants.jpg',
+  necklaces: '/images/Necklaces.jpg',
+  bangles: '/images/Bangles.jpg',
+  bracelets: '/images/Bracelets.jpg',
+  mens: "/images/Men's.jpg",
+
   p1: 'https://images.unsplash.com/photo-1538358485551-54c9925eb500',
   p2: 'https://images.unsplash.com/photo-1652434329242-645c771240ae',
   p3: 'https://images.unsplash.com/photo-1612011213731-4d7a4423b783',
@@ -36,7 +38,7 @@ const IMG = {
   craft2: 'https://images.unsplash.com/photo-1526907279934-3c9d2e53170f',
   craft3: 'https://images.unsplash.com/photo-1582043568452-86590c15107d',
   craft4: 'https://images.unsplash.com/photo-1582043568328-69ce6fea1a7b',
-}
+};
 
 const collections = [
   { title: 'Rings', tagline: 'Timeless Circles', img: IMG.rings },
@@ -46,7 +48,7 @@ const collections = [
   { title: 'Bangles', tagline: 'Heritage Reimagined', img: IMG.bangles },
   { title: 'Bracelets', tagline: 'Modern Elegance', img: IMG.bracelets },
   { title: "Men's", tagline: 'Refined Character', img: IMG.mens },
-]
+];
 
 const processSteps = [
   { title: 'Concept', desc: 'Vision translated to design brief', icon: Sparkles },
