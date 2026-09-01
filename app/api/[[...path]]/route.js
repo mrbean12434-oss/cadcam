@@ -9,10 +9,19 @@ const ADMIN_TOKEN = 'cch-admin-' + (process.env.ADMIN_PASSWORD || 'cadcam2026')
 
 let cachedClient = null
 async function getDb() {
-  if (!cachedClient) {
-    cachedClient = new MongoClient(uri)
-    await cachedClient.connect()
+  if (cachedClient) {
+    try {
+      // Verify the cached connection is still alive before reusing it
+      await cachedClient.db('admin').command({ ping: 1 })
+      return cachedClient.db(dbName)
+    } catch (err) {
+      // Connection went stale (e.g. "Topology is closed") — drop it and reconnect below
+      try { await cachedClient.close() } catch (_) {}
+      cachedClient = null
+    }
   }
+  cachedClient = new MongoClient(uri)
+  await cachedClient.connect()
   return cachedClient.db(dbName)
 }
 
